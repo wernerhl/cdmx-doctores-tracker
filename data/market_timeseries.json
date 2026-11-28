@@ -221,7 +221,7 @@
     "median_price": 4660000
   },
   {
-    "run_date": "2026-11-27",
+    "run_date": "2026-11-28",
     "colonia": "",
     "n_active": 48,
     "median_price_per_m2": 61604.98142888355,
@@ -234,7 +234,7 @@
     "median_price": 4530000
   },
   {
-    "run_date": "2026-11-27",
+    "run_date": "2026-11-28",
     "colonia": "Condesa",
     "n_active": 1,
     "median_price_per_m2": 94719.39379587972,
@@ -247,7 +247,7 @@
     "median_price": 4000000
   },
   {
-    "run_date": "2026-11-27",
+    "run_date": "2026-11-28",
     "colonia": "Del Valle",
     "n_active": 1,
     "median_price_per_m2": 80245.90163934426,
@@ -260,7 +260,7 @@
     "median_price": 4895000
   },
   {
-    "run_date": "2026-11-27",
+    "run_date": "2026-11-28",
     "colonia": "N\u00e1poles",
     "n_active": 1,
     "median_price_per_m2": 78947.36842105263,
@@ -273,29 +273,29 @@
     "median_price": 6000000
   },
   {
-    "run_date": "2026-11-27",
+    "run_date": "2026-11-28",
     "colonia": "San Rafael",
-    "n_active": 5,
-    "median_price_per_m2": 58671.42857142857,
-    "p25_price_per_m2": 55309.168443496805,
-    "p75_price_per_m2": 62289.156626506025,
-    "median_gross_yield": 0.0896396953194421,
+    "n_active": 4,
+    "median_price_per_m2": 56990.29850746269,
+    "p25_price_per_m2": 49068.08322917433,
+    "p75_price_per_m2": 59575.86058519794,
+    "median_gross_yield": 0.08874390279491078,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
-    "median_price": 4400000
+    "median_price": 4785000
   },
   {
-    "run_date": "2026-11-27",
+    "run_date": "2026-11-28",
     "colonia": "_TOTAL",
-    "n_active": 56,
-    "median_price_per_m2": 61801.30247376312,
-    "p25_price_per_m2": 45828.86611728926,
-    "p75_price_per_m2": 69366.30150671247,
-    "median_gross_yield": 0.09472486036566855,
+    "n_active": 55,
+    "median_price_per_m2": 61652.17391304348,
+    "p25_price_per_m2": 45123.07876923198,
+    "p75_price_per_m2": 69705.73946601345,
+    "median_gross_yield": 0.09449930165551101,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
-    "median_price": 4530000
+    "median_price": 4560000
   }
 ]

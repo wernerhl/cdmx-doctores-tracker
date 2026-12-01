@@ -221,7 +221,7 @@
     "median_price": 4660000
   },
   {
-    "run_date": "2026-11-29",
+    "run_date": "2026-12-01",
     "colonia": "",
     "n_active": 50,
     "median_price_per_m2": 62234.93671596405,
@@ -234,7 +234,7 @@
     "median_price": 4530000
   },
   {
-    "run_date": "2026-11-29",
+    "run_date": "2026-12-01",
     "colonia": "Condesa",
     "n_active": 1,
     "median_price_per_m2": 94719.39379587972,
@@ -247,7 +247,7 @@
     "median_price": 4000000
   },
   {
-    "run_date": "2026-11-29",
+    "run_date": "2026-12-01",
     "colonia": "Del Valle",
     "n_active": 1,
     "median_price_per_m2": 80245.90163934426,
@@ -260,7 +260,20 @@
     "median_price": 4895000
   },
   {
-    "run_date": "2026-11-29",
+    "run_date": "2026-12-01",
+    "colonia": "N\u00e1poles",
+    "n_active": 1,
+    "median_price_per_m2": 78947.36842105263,
+    "p25_price_per_m2": 78947.36842105263,
+    "p75_price_per_m2": 78947.36842105263,
+    "median_gross_yield": 0.08206644246359598,
+    "median_days_on_market": 0.0,
+    "new_count": 0,
+    "presumed_sold_count": 0,
+    "median_price": 6000000
+  },
+  {
+    "run_date": "2026-12-01",
     "colonia": "San Rafael",
     "n_active": 4,
     "median_price_per_m2": 56990.29850746269,
@@ -273,13 +286,13 @@
     "median_price": 4253500
   },
   {
-    "run_date": "2026-11-29",
+    "run_date": "2026-12-01",
     "colonia": "_TOTAL",
-    "n_active": 56,
-    "median_price_per_m2": 62234.93671596405,
-    "p25_price_per_m2": 47720.36253068204,
-    "p75_price_per_m2": 75386.80581071271,
-    "median_gross_yield": 0.09448952278630399,
+    "n_active": 57,
+    "median_price_per_m2": 62519.442397445346,
+    "p25_price_per_m2": 48115.59888579387,
+    "p75_price_per_m2": 75983.31346841478,
+    "median_gross_yield": 0.09447974391709696,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,

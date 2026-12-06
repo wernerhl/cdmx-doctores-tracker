@@ -221,33 +221,33 @@
     "median_price": 4660000
   },
   {
-    "run_date": "2026-12-05",
+    "run_date": "2026-12-06",
     "colonia": "",
-    "n_active": 65,
-    "median_price_per_m2": 49073.064340239915,
-    "p25_price_per_m2": 41379.31034482759,
-    "p75_price_per_m2": 62924.975,
-    "median_gross_yield": 0.11077641771166201,
+    "n_active": 63,
+    "median_price_per_m2": 48453.60824742268,
+    "p25_price_per_m2": 41697.11785898096,
+    "p75_price_per_m2": 63164.61515957447,
+    "median_gross_yield": 0.11380311359490788,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
-    "median_price": 3680000
+    "median_price": 3650000
   },
   {
-    "run_date": "2026-12-05",
+    "run_date": "2026-12-06",
     "colonia": "Condesa",
     "n_active": 1,
     "median_price_per_m2": 94719.39379587972,
     "p25_price_per_m2": 94719.39379587972,
     "p75_price_per_m2": 94719.39379587972,
-    "median_gross_yield": 0.0745010018901554,
+    "median_gross_yield": 0.07450100189015525,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
     "median_price": 4000000
   },
   {
-    "run_date": "2026-12-05",
+    "run_date": "2026-12-06",
     "colonia": "Doctores",
     "n_active": 1,
     "median_price_per_m2": 51730.769230769234,
@@ -260,20 +260,20 @@
     "median_price": 2690000
   },
   {
-    "run_date": "2026-12-05",
+    "run_date": "2026-12-06",
     "colonia": "Ju\u00e1rez",
-    "n_active": 1,
-    "median_price_per_m2": 91915.83610188261,
-    "p25_price_per_m2": 91915.83610188261,
-    "p75_price_per_m2": 91915.83610188261,
-    "median_gross_yield": 0.10323978753936794,
+    "n_active": 2,
+    "median_price_per_m2": 74829.86720348368,
+    "p25_price_per_m2": 66286.88275428422,
+    "p75_price_per_m2": 83372.85165268314,
+    "median_gross_yield": 0.11692964577935919,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
-    "median_price": 4150000
+    "median_price": 3778445
   },
   {
-    "run_date": "2026-12-05",
+    "run_date": "2026-12-06",
     "colonia": "Narvarte",
     "n_active": 1,
     "median_price_per_m2": 62994.65240641712,
@@ -286,7 +286,7 @@
     "median_price": 4712000
   },
   {
-    "run_date": "2026-12-05",
+    "run_date": "2026-12-06",
     "colonia": "San Rafael",
     "n_active": 5,
     "median_price_per_m2": 58671.42857142857,
@@ -299,16 +299,16 @@
     "median_price": 4250000
   },
   {
-    "run_date": "2026-12-05",
+    "run_date": "2026-12-06",
     "colonia": "_TOTAL",
-    "n_active": 74,
-    "median_price_per_m2": 50638.11188811189,
-    "p25_price_per_m2": 41538.214101904276,
-    "p75_price_per_m2": 62990.75581044891,
-    "median_gross_yield": 0.10992905728987758,
+    "n_active": 73,
+    "median_price_per_m2": 49444.444444444445,
+    "p25_price_per_m2": 42014.92537313433,
+    "p75_price_per_m2": 62994.65240641712,
+    "median_gross_yield": 0.11077641771166201,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
-    "median_price": 3868000
+    "median_price": 3800000
   }
 ]

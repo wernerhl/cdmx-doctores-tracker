@@ -221,20 +221,20 @@
     "median_price": 4660000
   },
   {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "colonia": "",
-    "n_active": 64,
+    "n_active": 60,
     "median_price_per_m2": 47205.01575299307,
-    "p25_price_per_m2": 39567.24061998323,
-    "p75_price_per_m2": 61124.542387279245,
-    "median_gross_yield": 0.12263631063519125,
+    "p25_price_per_m2": 39651.11072196928,
+    "p75_price_per_m2": 62241.38197236181,
+    "median_gross_yield": 0.12162293239505405,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
-    "median_price": 3901800
+    "median_price": 3943500
   },
   {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "colonia": "Condesa",
     "n_active": 1,
     "median_price_per_m2": 94719.39379587972,
@@ -247,7 +247,7 @@
     "median_price": 4000000
   },
   {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "colonia": "Doctores",
     "n_active": 1,
     "median_price_per_m2": 51730.769230769234,
@@ -260,7 +260,7 @@
     "median_price": 2690000
   },
   {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "colonia": "Ju\u00e1rez",
     "n_active": 2,
     "median_price_per_m2": 65600.77519379844,
@@ -273,7 +273,7 @@
     "median_price": 4825000
   },
   {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "colonia": "Narvarte",
     "n_active": 1,
     "median_price_per_m2": 62994.65240641712,
@@ -286,7 +286,7 @@
     "median_price": 4712000
   },
   {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "colonia": "San Rafael",
     "n_active": 4,
     "median_price_per_m2": 44508.12807881773,
@@ -299,13 +299,13 @@
     "median_price": 4178500
   },
   {
-    "run_date": "2026-12-25",
+    "run_date": "2026-12-26",
     "colonia": "_TOTAL",
-    "n_active": 73,
+    "n_active": 69,
     "median_price_per_m2": 48131.87351697101,
-    "p25_price_per_m2": 39505.01790316683,
-    "p75_price_per_m2": 62938.49775563607,
-    "median_gross_yield": 0.1221582214844657,
+    "p25_price_per_m2": 39597.77451022176,
+    "p75_price_per_m2": 62982.962618512494,
+    "median_gross_yield": 0.11876708589609994,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,

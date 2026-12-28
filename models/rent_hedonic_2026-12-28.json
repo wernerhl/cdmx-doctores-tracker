@@ -1,0 +1,41 @@
+{
+  "fit_date": "2026-12-28",
+  "n": 99,
+  "r_squared": 0.6701,
+  "residual_se": 0.6864,
+  "z_val": 1.28,
+  "beta": [
+    7.727062,
+    0.685297,
+    -0.063626,
+    -0.05816,
+    -0.0,
+    0.0,
+    0.185802,
+    0.41746,
+    -0.418713
+  ],
+  "feature_names": [
+    "intercept",
+    "log_area_m2",
+    "bedrooms",
+    "bathrooms",
+    "parking",
+    "has_elevator",
+    "colonia_Ju\u00e1rez",
+    "colonia_Tabacalera",
+    "colonia_Ver\u00f3nica Anz\u00fares"
+  ],
+  "colonias": [
+    "Del Valle",
+    "Ju\u00e1rez",
+    "Tabacalera",
+    "Ver\u00f3nica Anz\u00fares"
+  ],
+  "colonia_map": {
+    "Del Valle": 0,
+    "Ju\u00e1rez": 1,
+    "Tabacalera": 2,
+    "Ver\u00f3nica Anz\u00fares": 3
+  }
+}

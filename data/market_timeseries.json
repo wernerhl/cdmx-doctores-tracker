@@ -221,20 +221,20 @@
     "median_price": 4660000
   },
   {
-    "run_date": "2026-12-30",
+    "run_date": "2026-12-31",
     "colonia": "",
-    "n_active": 57,
-    "median_price_per_m2": 46935.84120982987,
-    "p25_price_per_m2": 40404.58937198068,
-    "p75_price_per_m2": 63836.586586586585,
-    "median_gross_yield": 0.11441825918187609,
+    "n_active": 58,
+    "median_price_per_m2": 47205.01575299307,
+    "p25_price_per_m2": 39673.913043478264,
+    "p75_price_per_m2": 64864.86486486487,
+    "median_gross_yield": 0.11414013809954776,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
-    "median_price": 3800000
+    "median_price": 3843499
   },
   {
-    "run_date": "2026-12-30",
+    "run_date": "2026-12-31",
     "colonia": "Condesa",
     "n_active": 1,
     "median_price_per_m2": 94719.39379587972,
@@ -247,7 +247,7 @@
     "median_price": 4000000
   },
   {
-    "run_date": "2026-12-30",
+    "run_date": "2026-12-31",
     "colonia": "Del Valle",
     "n_active": 2,
     "median_price_per_m2": 58641.46933819065,
@@ -260,7 +260,7 @@
     "median_price": 5447500
   },
   {
-    "run_date": "2026-12-30",
+    "run_date": "2026-12-31",
     "colonia": "Ju\u00e1rez",
     "n_active": 2,
     "median_price_per_m2": 65600.77519379844,
@@ -273,7 +273,7 @@
     "median_price": 4825000
   },
   {
-    "run_date": "2026-12-30",
+    "run_date": "2026-12-31",
     "colonia": "San Rafael",
     "n_active": 4,
     "median_price_per_m2": 44508.12807881773,
@@ -286,13 +286,13 @@
     "median_price": 4325000
   },
   {
-    "run_date": "2026-12-30",
+    "run_date": "2026-12-31",
     "colonia": "_TOTAL",
-    "n_active": 66,
-    "median_price_per_m2": 47205.01575299307,
-    "p25_price_per_m2": 39628.30840046029,
-    "p75_price_per_m2": 64864.86486486487,
-    "median_gross_yield": 0.11288127777821574,
+    "n_active": 67,
+    "median_price_per_m2": 47352.50787649654,
+    "p25_price_per_m2": 39536.70672974471,
+    "p75_price_per_m2": 64910.64105743005,
+    "median_gross_yield": 0.11096367137231175,
     "median_days_on_market": 0.0,
     "new_count": 0,
     "presumed_sold_count": 0,
